@@ -4,6 +4,8 @@ import asyncio
 import temporalio
 from temporalio.worker import Worker
 from temporal_research_workflows_v2 import (
+import utils.transport
+import utils.session
     BleedingEdgeResearchWorkflow,
     BleedingEdgeOrchestrator,
     bleeding_edge_research_activity,
