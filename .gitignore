@@ -10,7 +10,6 @@ ENV/
 env/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -21,7 +20,6 @@ env/
 Thumbs.db
 
 # Secrets
-.env
 *.key
 *.pem
 secrets/
@@ -43,3 +41,5 @@ build/
 # Temporary files
 tmp/
 temp/
+config.bat
+node_modules
